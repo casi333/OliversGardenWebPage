@@ -151,6 +151,10 @@
 
 /* ─── MÓVIL (≤ 500px) ─── */
 @media (max-width: 500px) {
+  .hero-tag { letter-spacing: 2px; padding: 8px 18px; border-radius: 18px; line-height: 1.6; }
+  .hero-tag-lugar { display: block; }
+  .hero-tag-sep { display: none; }
+
   section {
     padding: 64px 20px;
   }
