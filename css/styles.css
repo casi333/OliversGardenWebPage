@@ -121,14 +121,14 @@ nav.scrolled {
 }
 
 .nav-logo img {
-  height: 60px;
+  height: 76px;
   width: auto;
   filter: brightness(0) invert(1);
   transition: filter var(--transicion), height var(--transicion);
 }
 
 nav.scrolled .nav-logo img {
-  height: 44px;
+  height: 56px;
   filter: none;
 }
 
@@ -821,7 +821,7 @@ footer {
 }
 
 .footer-logo img {
-  height: 48px;
+  height: 90px;
   width: auto;
   margin-bottom: 14px;
   filter: brightness(0) invert(1);

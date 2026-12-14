@@ -24,6 +24,9 @@
 
 /* ─── TABLET PEQUEÑO (≤ 820px) ─── */
 @media (max-width: 820px) {
+  .nav-logo img { height: 58px; }
+  nav.scrolled .nav-logo img { height: 46px; }
+
   /* Nav */
   nav {
     padding: 16px 24px;
